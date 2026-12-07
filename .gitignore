@@ -1,0 +1,16 @@
+*.meta
+*.png
+*.jpg
+*.jpeg
+*.ttf
+*.otf
+*.wav
+*.mp3
+*.fbx
+*.gltf
+*.unity
+*.prefab
+*.asset
+*.pdf
+*.DS_Store
+__MACOSX/

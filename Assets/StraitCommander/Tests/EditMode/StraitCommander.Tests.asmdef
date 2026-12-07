@@ -1,0 +1,10 @@
+{
+  "name": "StraitCommander.Tests",
+  "rootNamespace": "StraitCommander.Tests",
+  "references": ["StraitCommander.Bus", "StraitCommander.Core", "StraitCommander.Sim", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "autoReferenced": false
+}

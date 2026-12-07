@@ -1,0 +1,121 @@
+{
+  "warningRange": 120,
+  "civilianSafeDistance": 30,
+  "warningPressure": 15,
+  "cutOffPressurePerSec": 20,
+  "decayPerSec": 5,
+  "controlTime": 5,
+  "surrenderThreshold": 80,
+  "escapePressure": 20,
+  "warningCooldown": 3,
+  "timeLimit": 300,
+  "proximityPerSec": 6,
+  "searchlightPerSec": 4,
+  "searchlightRange": 200,
+  "evidenceRange": 150,
+  "evidenceInterval": 4,
+  "collisionRadius": 4.5,
+  "targetCollisionDamage": 0.08,
+  "civilianCollisionDamage": 0.05,
+  "escapeZoneRadius": 70,
+  "arenaRadius": 1700,
+  "patrolMaxSpeed": 45,
+  "patrolAccel": 5.5,
+  "patrolBrake": 12,
+  "patrolTurnRate": 75,
+  "targetTypes": [
+    {
+      "id": "fast_boat",
+      "modelId": "fast_boat",
+      "radius": 6,
+      "maxSpeed": 38,
+      "agility": 75,
+      "nerve": 1.0,
+      "fuel": 150,
+      "size": [
+        4.3,
+        2.5,
+        14
+      ],
+      "color": [
+        0.15,
+        0.15,
+        0.18
+      ]
+    },
+    {
+      "id": "dhow",
+      "modelId": "dhow",
+      "radius": 9,
+      "maxSpeed": 24,
+      "agility": 40,
+      "nerve": 0.9,
+      "fuel": 400,
+      "size": [
+        6,
+        5,
+        22
+      ],
+      "color": [
+        0.55,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "id": "fishing_suspect",
+      "modelId": "fishing_boat",
+      "radius": 5,
+      "maxSpeed": 15,
+      "agility": 45,
+      "nerve": 0.8,
+      "fuel": 400,
+      "size": [
+        2.8,
+        3,
+        10
+      ],
+      "color": [
+        0.2,
+        0.6,
+        0.65
+      ]
+    },
+    {
+      "id": "decoy_civilian",
+      "modelId": "civilian_medium",
+      "radius": 8,
+      "maxSpeed": 16,
+      "agility": 30,
+      "nerve": 1.6,
+      "fuel": 400,
+      "size": [
+        5.4,
+        5,
+        18
+      ],
+      "color": [
+        0.6,
+        0.6,
+        0.62
+      ]
+    }
+  ],
+  "worldScale": 3,
+  "patrolModelId": "fast_boat",
+  "patrolSearchlightOffset": [
+    0,
+    2.1,
+    2.6
+  ],
+  "vesselDraftScale": 0.7,
+  "patrolTurnDrag": 0.35,
+  "waveSlopeEffect": 1.5,
+  "identifyRange": 70,
+  "identifyTime": 3,
+  "identifyMaxSpeed": 20,
+  "alertRadius": 450,
+  "requireIdentification": false,
+  "patrolThrottleRate": 0.5,
+  "startInHarbor": true
+}

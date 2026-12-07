@@ -1,0 +1,1 @@
+{ "name": "StraitCommander.Core", "rootNamespace": "StraitCommander.Mission.Core", "references": ["StraitCommander.Bus"], "autoReferenced": true }

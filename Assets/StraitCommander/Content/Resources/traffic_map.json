@@ -1,0 +1,583 @@
+{
+ "mapWidth": 1000,
+ "mapHeight": 625,
+ "nmPerUnit": 0.25,
+ "targetShipsPerDay": 70,
+ "warmupDays": 2,
+ "trafficMultiplier": 1.0,
+ "hardCapFactor": 2.0,
+ "serviceFactor": [
+  0.7,
+  1.0,
+  1.6
+ ],
+ "coverage": [
+  0.1,
+  0.3,
+  0.6
+ ],
+ "guiltyChance": 0.5,
+ "pollutionShare": 0.4,
+ "riskPerUndetected": 3,
+ "riskReductionPerCatch": 4,
+ "riskDecayPerHour": 0.02,
+ "pollutionPerShipHour": 0.004,
+ "innocentStopReputation": 0.04,
+ "reputationRecoverPerHour": 0.01,
+ "nodes": [
+  {
+   "id": "gulf_west",
+   "name": "Persian Gulf (inner entry)",
+   "kind": "entry",
+   "x": 40,
+   "y": 340,
+   "berths": 1,
+   "serviceMinutes": 60,
+   "placeholder": true
+  },
+  {
+   "id": "gulf_a",
+   "name": "Gulf waypoint A",
+   "kind": "junction",
+   "x": 220,
+   "y": 320,
+   "berths": 1,
+   "serviceMinutes": 60,
+   "placeholder": false
+  },
+  {
+   "id": "gulf_b",
+   "name": "Gulf waypoint B",
+   "kind": "junction",
+   "x": 420,
+   "y": 320,
+   "berths": 1,
+   "serviceMinutes": 60,
+   "placeholder": false
+  },
+  {
+   "id": "gulf_c",
+   "name": "Gulf waypoint C",
+   "kind": "junction",
+   "x": 560,
+   "y": 300,
+   "berths": 1,
+   "serviceMinutes": 60,
+   "placeholder": false
+  },
+  {
+   "id": "strait_w",
+   "name": "Strait west approach",
+   "kind": "junction",
+   "x": 650,
+   "y": 300,
+   "berths": 1,
+   "serviceMinutes": 60,
+   "placeholder": false
+  },
+  {
+   "id": "strait_m",
+   "name": "Strait checkpoint",
+   "kind": "checkpoint",
+   "x": 730,
+   "y": 300,
+   "berths": 3,
+   "serviceMinutes": 60,
+   "placeholder": true
+  },
+  {
+   "id": "strait_e",
+   "name": "Strait east approach",
+   "kind": "junction",
+   "x": 810,
+   "y": 305,
+   "berths": 1,
+   "serviceMinutes": 60,
+   "placeholder": false
+  },
+  {
+   "id": "gulf_oman",
+   "name": "Gulf of Oman (outer entry)",
+   "kind": "entry",
+   "x": 960,
+   "y": 350,
+   "berths": 1,
+   "serviceMinutes": 60,
+   "placeholder": true
+  },
+  {
+   "id": "bandar_abbas",
+   "name": "Bandar Abbas",
+   "kind": "port",
+   "x": 600,
+   "y": 214,
+   "berths": 4,
+   "serviceMinutes": 60,
+   "placeholder": true
+  },
+  {
+   "id": "qeshm",
+   "name": "Qeshm",
+   "kind": "port",
+   "x": 478,
+   "y": 260,
+   "berths": 3,
+   "serviceMinutes": 60,
+   "placeholder": true
+  },
+  {
+   "id": "lengeh",
+   "name": "Lengeh",
+   "kind": "port",
+   "x": 340,
+   "y": 252,
+   "berths": 3,
+   "serviceMinutes": 60,
+   "placeholder": true
+  },
+  {
+   "id": "terminal_a",
+   "name": "Oil terminal A",
+   "kind": "terminal",
+   "x": 230,
+   "y": 265,
+   "berths": 3,
+   "serviceMinutes": 60,
+   "placeholder": true
+  },
+  {
+   "id": "terminal_b",
+   "name": "Oil terminal B",
+   "kind": "terminal",
+   "x": 330,
+   "y": 370,
+   "berths": 3,
+   "serviceMinutes": 60,
+   "placeholder": true
+  }
+ ],
+ "edges": [
+  {
+   "id": "gulf_west__gulf_a",
+   "from": "gulf_west",
+   "to": "gulf_a",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_a__gulf_west",
+   "from": "gulf_a",
+   "to": "gulf_west",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_a__gulf_b",
+   "from": "gulf_a",
+   "to": "gulf_b",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_b__gulf_a",
+   "from": "gulf_b",
+   "to": "gulf_a",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_b__gulf_c",
+   "from": "gulf_b",
+   "to": "gulf_c",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_c__gulf_b",
+   "from": "gulf_c",
+   "to": "gulf_b",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_c__strait_w",
+   "from": "gulf_c",
+   "to": "strait_w",
+   "capacity": 12,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "strait_w__gulf_c",
+   "from": "strait_w",
+   "to": "gulf_c",
+   "capacity": 12,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "strait_w__strait_m",
+   "from": "strait_w",
+   "to": "strait_m",
+   "capacity": 10,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "strait_m__strait_w",
+   "from": "strait_m",
+   "to": "strait_w",
+   "capacity": 10,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "strait_m__strait_e",
+   "from": "strait_m",
+   "to": "strait_e",
+   "capacity": 10,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "strait_e__strait_m",
+   "from": "strait_e",
+   "to": "strait_m",
+   "capacity": 10,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "strait_e__gulf_oman",
+   "from": "strait_e",
+   "to": "gulf_oman",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_oman__strait_e",
+   "from": "gulf_oman",
+   "to": "strait_e",
+   "capacity": 14,
+   "speedLimitKn": 99
+  },
+  {
+   "id": "gulf_a__lengeh",
+   "from": "gulf_a",
+   "to": "lengeh",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "lengeh__gulf_a",
+   "from": "lengeh",
+   "to": "gulf_a",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "gulf_b__qeshm",
+   "from": "gulf_b",
+   "to": "qeshm",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "qeshm__gulf_b",
+   "from": "qeshm",
+   "to": "gulf_b",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "gulf_c__bandar_abbas",
+   "from": "gulf_c",
+   "to": "bandar_abbas",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "bandar_abbas__gulf_c",
+   "from": "bandar_abbas",
+   "to": "gulf_c",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "gulf_a__terminal_a",
+   "from": "gulf_a",
+   "to": "terminal_a",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "terminal_a__gulf_a",
+   "from": "terminal_a",
+   "to": "gulf_a",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "gulf_b__terminal_b",
+   "from": "gulf_b",
+   "to": "terminal_b",
+   "capacity": 6,
+   "speedLimitKn": 10
+  },
+  {
+   "id": "terminal_b__gulf_b",
+   "from": "terminal_b",
+   "to": "gulf_b",
+   "capacity": 6,
+   "speedLimitKn": 10
+  }
+ ],
+ "shipTypes": [
+  {
+   "id": "tanker",
+   "label": "Tanker",
+   "callKind": "terminal",
+   "speedKn": 12,
+   "serviceMinutes": 480,
+   "value": 3,
+   "pollution": 1.6,
+   "color": [
+    0.95,
+    0.55,
+    0.2
+   ]
+  },
+  {
+   "id": "container",
+   "label": "Container ship",
+   "callKind": "port",
+   "speedKn": 14,
+   "serviceMinutes": 600,
+   "value": 2,
+   "pollution": 0.7,
+   "color": [
+    0.4,
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "id": "bulk",
+   "label": "Bulk carrier",
+   "callKind": "port",
+   "speedKn": 10,
+   "serviceMinutes": 480,
+   "value": 1,
+   "pollution": 1.0,
+   "color": [
+    0.8,
+    0.8,
+    0.55
+   ]
+  }
+ ],
+ "spawns": [
+  {
+   "entry": "gulf_west",
+   "exit": "gulf_oman",
+   "shipType": "tanker",
+   "perHour": 0.9,
+   "portCallChance": 0.0
+  },
+  {
+   "entry": "gulf_oman",
+   "exit": "gulf_west",
+   "shipType": "tanker",
+   "perHour": 0.8,
+   "portCallChance": 0.5
+  },
+  {
+   "entry": "gulf_west",
+   "exit": "gulf_oman",
+   "shipType": "container",
+   "perHour": 0.5,
+   "portCallChance": 0.25
+  },
+  {
+   "entry": "gulf_oman",
+   "exit": "gulf_west",
+   "shipType": "container",
+   "perHour": 0.6,
+   "portCallChance": 0.5
+  },
+  {
+   "entry": "gulf_oman",
+   "exit": "gulf_west",
+   "shipType": "bulk",
+   "perHour": 0.3,
+   "portCallChance": 0.7
+  },
+  {
+   "entry": "gulf_west",
+   "exit": "gulf_oman",
+   "shipType": "bulk",
+   "perHour": 0.2,
+   "portCallChance": 0.3
+  }
+ ],
+ "land": [
+  {
+   "name": "Iran coast (schematic)",
+   "points": [
+    0,
+    0,
+    1000,
+    0,
+    1000,
+    275,
+    960,
+    292,
+    910,
+    272,
+    860,
+    250,
+    800,
+    222,
+    750,
+    205,
+    700,
+    198,
+    650,
+    192,
+    600,
+    198,
+    545,
+    205,
+    480,
+    218,
+    420,
+    232,
+    350,
+    240,
+    260,
+    236,
+    170,
+    215,
+    100,
+    185,
+    40,
+    150,
+    0,
+    125
+   ],
+   "placeholder": true
+  },
+  {
+   "name": "Arabian peninsula and Musandam (schematic)",
+   "points": [
+    0,
+    625,
+    1000,
+    625,
+    1000,
+    470,
+    950,
+    440,
+    900,
+    400,
+    850,
+    362,
+    805,
+    335,
+    775,
+    328,
+    748,
+    345,
+    728,
+    385,
+    700,
+    425,
+    650,
+    445,
+    590,
+    458,
+    520,
+    468,
+    440,
+    478,
+    350,
+    472,
+    260,
+    452,
+    170,
+    440,
+    90,
+    432,
+    0,
+    455
+   ],
+   "placeholder": true
+  },
+  {
+   "name": "Qeshm island (schematic)",
+   "points": [
+    430,
+    236,
+    470,
+    230,
+    515,
+    234,
+    520,
+    246,
+    480,
+    252,
+    440,
+    248
+   ],
+   "placeholder": true
+  },
+  {
+   "name": "Hormuz island (schematic)",
+   "points": [
+    612,
+    266,
+    632,
+    262,
+    642,
+    272,
+    626,
+    282,
+    610,
+    278
+   ],
+   "placeholder": true
+  }
+ ],
+ "labels": [
+  {
+   "text": "IRAN",
+   "x": 420,
+   "y": 90,
+   "size": 22
+  },
+  {
+   "text": "ARABIAN PENINSULA",
+   "x": 380,
+   "y": 555,
+   "size": 22
+  },
+  {
+   "text": "PERSIAN GULF",
+   "x": 230,
+   "y": 395,
+   "size": 18
+  },
+  {
+   "text": "STRAIT OF HORMUZ",
+   "x": 690,
+   "y": 352,
+   "size": 14
+  },
+  {
+   "text": "GULF OF OMAN",
+   "x": 880,
+   "y": 318,
+   "size": 16
+  },
+  {
+   "text": "SCHEMATIC MAP - NOT TO SCALE",
+   "x": 500,
+   "y": 600,
+   "size": 12
+  }
+ ]
+}
